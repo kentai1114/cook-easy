@@ -4,6 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>有手就煮</title>
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#c8161d">
+<meta name="apple-mobile-web-app-title" content="有手就煮">
 <meta name="claude:search" content="港式家常菜食譜 web app：剔低屋企有咩材料，即刻列出煮得邊款菜、仲差咩，再一步步教你煮，每步有計時器，可以複製買餸清單。收錄四百二十味家常麵、飯、煲、餸同茶餐廳飲品，以港式為主，亦有台式、中式、泰式、韓式同日式，例如譚仔風雲南米線、乾炒牛河、星洲炒米、雞煲、臘味煲仔飯、可樂雞翼、麻婆豆腐、蒸水蛋、港式奶茶同凍檸茶，可以搜尋菜式或材料、收藏鍾意嘅菜、篩選新手菜同 30 分鐘內煮得好嘅快手菜，唔知食咩可以撳「幫我揀」隨機配一餐。外觀似茶餐廳牆身餐牌，紅字招牌配薄荷綠紙磚。Pantry-based recipe finder and step-by-step cooking guide for Hong Kong cha chaan teng food.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -30,6 +35,7 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid var(-
 .hin{max-width:1240px;margin:auto;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;align-items:stretch}
 .sign{background:var(--card);border:3px solid var(--red);box-shadow:inset 0 0 0 4px var(--card),inset 0 0 0 6px var(--red);padding:20px 26px}
 h1{font:900 clamp(34px,5vw,50px)/1.05 "Noto Serif TC",serif;color:var(--red);margin:0 0 8px;letter-spacing:-.01em}
+.brand{display:flex;align-items:center;gap:.28em}.logo{width:1.15em;height:1.15em;flex:none;border-radius:.24em;box-shadow:0 2px 6px rgb(0 0 0/.18)}
 .hero p{margin:0;color:var(--mute);max-width:36em}
 .count{display:flex;gap:22px;align-items:center}
 .count div{text-align:center}
@@ -149,7 +155,7 @@ pre{white-space:pre-wrap;background:var(--bg);border:1px solid var(--line);borde
 <header class="hero" id="home">
   <div class="hin">
     <div class="sign">
-      <h1>有手就煮</h1>
+      <h1 class="brand"><img class="logo" src="icon.svg" alt="">有手就煮</h1>
       <p>剔低屋企有咩材料，餐牌即刻話你煮得邊味、仲差咩。麵、飯、煲、餸同飲品，揀一味跟住一步步煮，每步有計時。</p>
     </div>
     <div class="sign count" aria-live="polite">
